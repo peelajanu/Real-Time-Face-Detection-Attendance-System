@@ -1,10 +1,5 @@
 # Real-Time Face Detection using OpenCV
 
-
-
-[Image of face detection]
-
-
 This is a simple, real-time face detection application built with Python and OpenCV. It uses a Haar Cascade classifier to identify and draw rectangles around faces captured by a webcam.
 
 ## ✨ Features
